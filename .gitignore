@@ -8,3 +8,8 @@ DATA/app.db
 DATA/users.txt
 .streamlit/secrets.toml
 practice/
+DATA/app.db-*
+*.db
+*.db-*
+users.txt
+demo.txt
